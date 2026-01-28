@@ -1,0 +1,1 @@
+HOTKEY=ctrl+shift+0
